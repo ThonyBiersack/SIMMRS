@@ -65,6 +65,9 @@
             >
                 Sign in
             </button>
+            <a href="/regist" class="text-center text-sm font-medium text-sky-600 hover:text-sky-700 dark:text-sky-400 dark:hover:text-sky-300">
+                Belum punya akun? Daftar di sini
+            </a>
         </form>
     </div>
 @endsection
